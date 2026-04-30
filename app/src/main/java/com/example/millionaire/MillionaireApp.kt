@@ -1,8 +1,7 @@
 package com.example.millionaire
 
 import android.app.Application
-import com.example.millionaire.data.AppDatabase
+import dagger.hilt.android.HiltAndroidApp
 
-class MillionaireApp : Application() {
-    val database by lazy { AppDatabase.getDatabase(this) }
-}
+@HiltAndroidApp
+class MillionaireApp : Application()
